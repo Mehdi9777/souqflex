@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SouqFlex">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0fa890"/>
+      <stop offset="1" stop-color="#0d7d6c"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path d="M34.5 14h9.2a4 4 0 0 1 4 4v9.2a4 4 0 0 1-1.17 2.83L31.8 44.76a4 4 0 0 1-5.66 0l-9.9-9.9a4 4 0 0 1 0-5.66L30.9 14.6a4 4 0 0 1 2.83-1.17z" fill="#ffffff"/>
+  <circle cx="40" cy="22" r="3.4" fill="#0d7d6c"/>
+  <path d="M21 40c3.6-2.2 7.4-2.2 11 0" fill="none" stroke="#0d7d6c" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
